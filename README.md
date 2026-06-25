@@ -23,6 +23,7 @@ The backend exposes REST APIs to support these pages and uses MySQL for persiste
 ## Technologies
 
 - Node.js
+- REST API
 - Express.js
 - MySQL / mysql2
 - Vanilla HTML/CSS/JavaScript
