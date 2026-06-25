@@ -1,0 +1,501 @@
+roomID,roomNo,length,width,height,storageType,availabilityStatus,rentalPricePerDay,warehouseID,leaseID,email
+SRW0050001,R721,33.86,49.56,14.49,Bulk Storage,Available,155.21,W005,NULL,NULL
+SRW0070002,R395,24.52,44.92,5.53,Bulk Storage,Reserved,229.98,W007,L00070,russell.holloway2139@yahoo.com
+SRW0060003,R373,16.78,26.16,4.77,Hazardous Materials Storage,Reserved,473.5,W006,L01183,patrick.bennett2741@hotmail.com
+SRW0020004,R883,23.38,16.67,11.28,General Storage,Reserved,477.68,W002,L01249,morgan.williams3888@hotmail.com
+SRW0080005,R211,22.38,23.1,7.13,Bulk Storage,Reserved,203.65,W008,L02632,william.swanson8044@yahoo.com
+SRW0010006,R883,29.81,40.18,5.22,Dry Storage,Occupied,401.57,W001,L01234,shelia.davis1408@yahoo.com
+SRW0040007,R901,8.79,16.25,14.03,Hazardous Materials Storage,Reserved,322.35,W004,L02191,regina.everett8720@hotmail.com
+SRW0100008,R671,29.25,30.41,9.97,Dry Storage,Occupied,242.9,W010,L02368,david.sanchez4081@hotmail.com
+SRW0010009,R149,5.5,34.17,7.26,Cold Storage,Under Maintenance,278.14,W001,NULL,NULL
+SRW0030010,R326,33.06,11.74,7.9,Dry Storage,Available,209.62,W003,NULL,NULL
+SRW0010011,R251,31.9,31.87,8.35,Hazardous Materials Storage,Available,312.89,W001,NULL,NULL
+SRW0010012,R392,32.28,11.62,9.63,Bulk Storage,Occupied,175.8,W001,L00183,eric.marquez9852@yahoo.com
+SRW0060013,R506,42.74,47.99,13.17,Cold Storage,Available,466.09,W006,NULL,NULL
+SRW0040014,R831,12.89,17.16,14.27,Cold Storage,Under Maintenance,95.18,W004,NULL,NULL
+SRW0030015,R704,8.25,12.95,13.18,General Storage,Available,138.33,W003,NULL,NULL
+SRW0070016,R644,43.12,35.97,12.82,Hazardous Materials Storage,Reserved,464.68,W007,L00761,yvonne.jackson1444@gmail.com
+SRW0100017,R199,18.02,47.48,13.42,Hazardous Materials Storage,Occupied,138.22,W010,L00978,jessica.galloway6847@gmail.com
+SRW0080018,R466,20.79,14.31,4.82,Dry Storage,Available,388.58,W008,NULL,NULL
+SRW0050019,R658,11.05,7.26,7.6,Dry Storage,Available,273.86,W005,NULL,NULL
+SRW0080020,R508,28.15,9.11,13.85,Dry Storage,Occupied,396.19,W008,L02052,blake.ramos1968@gmail.com
+SRW0090021,R498,42.04,13.03,11.73,Bulk Storage,Reserved,417.61,W009,L00077,john.rodriguez5273@hotmail.com
+SRW0070022,R924,15.48,21.74,11.36,Hazardous Materials Storage,Available,194.19,W007,NULL,NULL
+SRW0100023,R458,9.49,10.24,9.58,Dry Storage,Available,294.27,W010,NULL,NULL
+SRW0040024,R252,32.08,9.88,10.46,Cold Storage,Reserved,412.98,W004,L01665,amanda.williamson8943@yahoo.com
+SRW0040025,R432,33.7,46.69,9.02,Hazardous Materials Storage,Available,141.53,W004,NULL,NULL
+SRW0020026,R233,6.71,9.93,7.39,Bulk Storage,Occupied,162.45,W002,L01904,erika.tran1402@yahoo.com
+SRW0080027,R121,27.05,22.59,6.09,Hazardous Materials Storage,Available,150.96,W008,NULL,NULL
+SRW0020028,R108,15.39,5.39,8.44,Bulk Storage,Occupied,330.28,W002,L01862,matthew.jimenez3912@hotmail.com
+SRW0080029,R771,16.63,35.54,11.08,General Storage,Under Maintenance,491.34,W008,NULL,NULL
+SRW0040030,R351,40.81,29.22,13.59,Hazardous Materials Storage,Occupied,124.05,W004,L00516,summer.saunders3051@yahoo.com
+SRW0080031,R930,34.63,5.7,12.49,Dry Storage,Reserved,285.16,W008,L02995,sarah.grant1480@gmail.com
+SRW0040032,R152,41.35,9.33,3.43,General Storage,Reserved,489.31,W004,L02700,amber.fernandez9502@gmail.com
+SRW0050033,R707,23.7,17.73,11.84,Hazardous Materials Storage,Available,489.51,W005,NULL,NULL
+SRW0100034,R923,8.25,49.92,8.57,Dry Storage,Occupied,63.48,W010,L02099,pamela.cuevas9992@yahoo.com
+SRW0020035,R385,38.82,40.06,9.85,Hazardous Materials Storage,Available,319.26,W002,NULL,NULL
+SRW0060036,R821,11.22,47.45,6.33,Cold Storage,Available,456.15,W006,NULL,NULL
+SRW0050037,R769,29.91,31.97,13.59,Dry Storage,Reserved,432.99,W005,L02609,chelsea.crawford1737@hotmail.com
+SRW0090038,R568,32.63,18.27,3.94,Hazardous Materials Storage,Reserved,306.25,W009,L00653,julie.valdez9080@gmail.com
+SRW0070039,R170,13.58,19.32,4.21,Hazardous Materials Storage,Reserved,453.62,W007,L01380,michele.livingston6562@yahoo.com
+SRW0100040,R126,22.18,23.35,12.28,General Storage,Available,193.99,W010,NULL,NULL
+SRW0100041,R855,14.74,13.2,14.0,Dry Storage,Occupied,261.69,W010,L01389,brett.church5248@gmail.com
+SRW0080042,R735,5.9,8.83,4.18,Hazardous Materials Storage,Under Maintenance,271.55,W008,NULL,NULL
+SRW0010043,R611,17.2,31.23,5.03,Dry Storage,Under Maintenance,319.43,W001,NULL,NULL
+SRW0100044,R551,23.5,22.35,7.87,Hazardous Materials Storage,Under Maintenance,54.89,W010,NULL,NULL
+SRW0100045,R960,37.33,23.28,13.97,General Storage,Available,425.28,W010,NULL,NULL
+SRW0010046,R117,36.46,45.79,12.09,Dry Storage,Occupied,433.71,W001,L00158,laura.powell8059@hotmail.com
+SRW0050047,R334,38.04,22.61,12.88,Hazardous Materials Storage,Available,110.54,W005,NULL,NULL
+SRW0070048,R477,31.51,39.12,11.92,Hazardous Materials Storage,Under Maintenance,336.18,W007,NULL,NULL
+SRW0030049,R978,13.44,12.82,5.05,Dry Storage,Occupied,224.77,W003,L00057,matthew.jimenez3912@hotmail.com
+SRW0100050,R548,47.12,48.37,4.72,Cold Storage,Under Maintenance,209.09,W010,NULL,NULL
+SRW0010051,R403,42.94,8.55,8.45,Hazardous Materials Storage,Available,371.22,W001,NULL,NULL
+SRW0020052,R445,25.06,25.12,9.96,Dry Storage,Reserved,333.8,W002,L02765,cynthia.morris9978@hotmail.com
+SRW0030053,R838,44.11,45.08,14.69,Dry Storage,Reserved,488.28,W003,L01374,shelley.wilson6201@hotmail.com
+SRW0100054,R788,19.08,35.81,3.95,General Storage,Occupied,208.36,W010,L01513,christopher.hill1498@gmail.com
+SRW0060055,R132,48.28,22.69,8.31,Dry Storage,Available,162.89,W006,NULL,NULL
+SRW0060056,R701,14.78,6.09,11.64,Dry Storage,Reserved,161.01,W006,L01534,jennifer.dean6628@hotmail.com
+SRW0040057,R413,27.49,24.76,4.04,General Storage,Occupied,165.62,W004,L00914,debbie.richardson167@hotmail.com
+SRW0020058,R626,47.04,37.99,12.93,Bulk Storage,Occupied,58.75,W002,L01816,blake.wilcox4768@gmail.com
+SRW0080059,R334,36.8,34.45,3.09,Dry Storage,Available,367.23,W008,NULL,NULL
+SRW0020060,R661,21.59,14.73,8.32,General Storage,Reserved,365.41,W002,L00243,kimberly.hansen3955@yahoo.com
+SRW0030061,R697,5.09,27.2,12.46,General Storage,Under Maintenance,204.92,W003,NULL,NULL
+SRW0050062,R764,48.59,28.98,10.54,Bulk Storage,Under Maintenance,306.7,W005,NULL,NULL
+SRW0040063,R938,21.56,48.0,12.47,Cold Storage,Under Maintenance,363.15,W004,NULL,NULL
+SRW0100064,R635,39.61,41.41,9.92,Hazardous Materials Storage,Reserved,235.19,W010,L02649,shawna.hill8459@gmail.com
+SRW0070065,R719,46.62,45.34,8.24,General Storage,Under Maintenance,52.71,W007,NULL,NULL
+SRW0080066,R568,21.32,6.4,10.62,Bulk Storage,Available,276.01,W008,NULL,NULL
+SRW0080067,R159,6.21,45.33,4.89,Cold Storage,Occupied,214.0,W008,L01870,billy.harrington1521@yahoo.com
+SRW0090068,R470,42.42,11.11,10.83,Dry Storage,Occupied,484.2,W009,L02595,ariel.johnson7507@yahoo.com
+SRW0040069,R555,28.04,49.99,6.56,General Storage,Reserved,475.24,W004,L01746,matthew.holmes9448@yahoo.com
+SRW0070070,R576,21.7,34.41,13.73,General Storage,Under Maintenance,495.71,W007,NULL,NULL
+SRW0090071,R292,5.99,34.79,7.26,Hazardous Materials Storage,Available,53.5,W009,NULL,NULL
+SRW0080072,R492,15.45,26.21,12.51,Dry Storage,Available,332.0,W008,NULL,NULL
+SRW0030073,R535,30.95,35.2,3.03,Cold Storage,Reserved,343.13,W003,L02173,tommy.james233@gmail.com
+SRW0020074,R413,32.99,34.89,6.42,Hazardous Materials Storage,Available,477.85,W002,NULL,NULL
+SRW0090075,R611,14.41,36.06,8.44,Hazardous Materials Storage,Reserved,165.24,W009,L02875,kimberly.bowman9859@gmail.com
+SRW0010076,R201,17.25,17.39,12.98,Hazardous Materials Storage,Available,160.37,W001,NULL,NULL
+SRW0100077,R732,48.78,32.39,13.67,General Storage,Under Maintenance,61.9,W010,NULL,NULL
+SRW0070078,R246,10.44,26.87,6.92,Bulk Storage,Occupied,352.89,W007,L01838,christopher.franco3745@gmail.com
+SRW0040079,R888,46.34,48.06,10.47,Bulk Storage,Occupied,67.71,W004,L01785,cody.gonzalez3523@hotmail.com
+SRW0060080,R573,39.96,49.97,8.49,Dry Storage,Available,234.75,W006,NULL,NULL
+SRW0050081,R315,42.85,19.09,5.8,Dry Storage,Reserved,468.52,W005,L01528,christopher.franco3745@gmail.com
+SRW0100082,R220,41.59,6.79,5.26,General Storage,Under Maintenance,283.17,W010,NULL,NULL
+SRW0040083,R834,47.55,30.32,4.1,Hazardous Materials Storage,Occupied,401.1,W004,L00898,anthony.graham9580@hotmail.com
+SRW0100084,R174,14.21,39.68,12.49,Hazardous Materials Storage,Under Maintenance,418.09,W010,NULL,NULL
+SRW0050085,R480,29.73,31.08,8.22,Hazardous Materials Storage,Occupied,429.82,W005,L01298,angelica.morgan2425@yahoo.com
+SRW0030086,R870,48.42,6.63,7.71,Hazardous Materials Storage,Available,367.79,W003,NULL,NULL
+SRW0030087,R685,46.85,26.03,5.8,Hazardous Materials Storage,Reserved,391.35,W003,L01307,diana.wright9378@gmail.com
+SRW0090088,R581,6.77,16.78,3.49,General Storage,Occupied,241.55,W009,L01585,michael.walker2043@hotmail.com
+SRW0090089,R986,25.65,42.4,8.71,General Storage,Reserved,391.41,W009,L00070,russell.holloway2139@yahoo.com
+SRW0020090,R507,23.87,20.13,12.77,Hazardous Materials Storage,Reserved,258.48,W002,L00421,mary.ortiz3064@gmail.com
+SRW0030091,R253,23.84,47.0,13.71,Dry Storage,Occupied,213.12,W003,L01802,shelley.nichols4176@hotmail.com
+SRW0080092,R942,28.96,45.82,4.99,Cold Storage,Reserved,258.31,W008,L00140,tiffany.arellano8349@hotmail.com
+SRW0100093,R439,26.92,15.19,3.23,Bulk Storage,Under Maintenance,458.32,W010,NULL,NULL
+SRW0060094,R508,36.64,44.24,5.33,Bulk Storage,Reserved,243.23,W006,L02053,robert.ortiz727@gmail.com
+SRW0020095,R783,40.04,34.05,9.29,Bulk Storage,Occupied,396.2,W002,L01228,rachel.martin7026@gmail.com
+SRW0010096,R736,26.99,28.77,11.24,Dry Storage,Reserved,335.49,W001,L02761,roger.johnson9961@hotmail.com
+SRW0080097,R253,21.86,19.23,9.29,Hazardous Materials Storage,Reserved,295.36,W008,L00532,jessica.nelson2350@gmail.com
+SRW0030098,R330,15.12,48.23,9.83,Cold Storage,Available,162.55,W003,NULL,NULL
+SRW0030099,R278,45.52,21.15,12.33,Dry Storage,Reserved,327.76,W003,L02626,dawn.castaneda902@hotmail.com
+SRW0070100,R851,17.37,6.59,6.03,Dry Storage,Under Maintenance,147.49,W007,NULL,NULL
+SRW0060101,R185,14.53,23.22,3.4,Bulk Storage,Reserved,260.27,W006,L01198,kayla.smith2085@gmail.com
+SRW0040102,R876,42.22,49.04,5.2,General Storage,Occupied,464.24,W004,L00478,anthony.klein7434@yahoo.com
+SRW0060103,R787,46.53,30.84,5.15,General Storage,Under Maintenance,457.37,W006,NULL,NULL
+SRW0020104,R492,9.36,15.06,7.14,General Storage,Occupied,104.63,W002,L00543,jesse.macias5312@yahoo.com
+SRW0060105,R898,36.39,7.7,11.56,Cold Storage,Available,89.78,W006,NULL,NULL
+SRW0040106,R512,43.22,42.4,10.43,Cold Storage,Under Maintenance,184.37,W004,NULL,NULL
+SRW0100107,R896,10.32,15.08,7.07,Bulk Storage,Under Maintenance,358.06,W010,NULL,NULL
+SRW0050108,R293,22.3,45.22,5.99,Bulk Storage,Occupied,435.25,W005,L01103,denise.harmon5586@gmail.com
+SRW0080109,R142,19.21,17.54,8.25,Dry Storage,Available,374.9,W008,NULL,NULL
+SRW0070110,R191,5.39,47.25,14.82,Hazardous Materials Storage,Under Maintenance,152.0,W007,NULL,NULL
+SRW0030111,R141,9.29,8.43,3.76,General Storage,Occupied,289.04,W003,L00509,alexander.perry5986@gmail.com
+SRW0070112,R113,8.96,49.83,5.41,General Storage,Reserved,103.14,W007,L02288,katherine.stevens2300@hotmail.com
+SRW0050113,R830,38.02,32.11,8.52,Dry Storage,Available,346.39,W005,NULL,NULL
+SRW0100114,R155,17.62,34.72,11.33,Bulk Storage,Available,239.75,W010,NULL,NULL
+SRW0080115,R485,24.35,24.92,11.22,General Storage,Reserved,398.05,W008,L02922,megan.griffin9214@hotmail.com
+SRW0040116,R151,15.18,13.59,7.92,Cold Storage,Reserved,246.49,W004,L01361,megan.cook2303@yahoo.com
+SRW0080117,R482,23.48,44.34,5.67,Bulk Storage,Occupied,381.22,W008,L01052,phyllis.williams8189@gmail.com
+SRW0060118,R282,5.39,6.99,3.23,Cold Storage,Occupied,397.26,W006,L02519,alexis.taylor7123@hotmail.com
+SRW0100119,R878,11.32,11.17,3.38,Hazardous Materials Storage,Reserved,65.21,W010,L00804,kayla.smith2085@gmail.com
+SRW0060120,R661,42.42,27.81,5.69,Hazardous Materials Storage,Reserved,55.17,W006,L02128,jason.schwartz8431@gmail.com
+SRW0090121,R839,39.13,36.57,6.76,Hazardous Materials Storage,Reserved,163.45,W009,L02234,melissa.moss9561@gmail.com
+SRW0090122,R833,21.04,7.24,5.18,Dry Storage,Available,105.68,W009,NULL,NULL
+SRW0060123,R178,28.55,13.12,9.38,Hazardous Materials Storage,Available,410.43,W006,NULL,NULL
+SRW0010124,R516,10.84,44.9,12.35,Cold Storage,Occupied,118.63,W001,L02963,russell.white3014@hotmail.com
+SRW0050125,R326,39.09,32.86,6.61,Bulk Storage,Occupied,124.27,W005,L00117,chad.andrews8872@hotmail.com
+SRW0090126,R623,35.27,22.8,5.47,Dry Storage,Available,157.93,W009,NULL,NULL
+SRW0050127,R308,20.14,21.6,12.69,Dry Storage,Available,359.07,W005,NULL,NULL
+SRW0070128,R214,40.7,23.91,8.9,Dry Storage,Under Maintenance,75.94,W007,NULL,NULL
+SRW0020129,R698,48.31,26.57,5.83,Hazardous Materials Storage,Reserved,414.98,W002,L02623,stephanie.peterson7456@hotmail.com
+SRW0040130,R911,6.16,29.06,9.99,Dry Storage,Reserved,243.41,W004,L02008,dean.gordon7802@yahoo.com
+SRW0090131,R561,22.36,17.72,11.84,Cold Storage,Reserved,253.18,W009,L00719,jack.johnson4643@yahoo.com
+SRW0070132,R446,30.19,13.96,13.01,Bulk Storage,Occupied,342.99,W007,L02238,karen.cantrell6031@gmail.com
+SRW0050133,R852,22.07,32.92,13.32,Hazardous Materials Storage,Reserved,384.63,W005,L02205,susan.osborn6653@hotmail.com
+SRW0090134,R566,17.96,18.86,6.91,Bulk Storage,Occupied,231.94,W009,L01004,tammy.armstrong8635@yahoo.com
+SRW0010135,R509,34.2,39.06,5.55,Dry Storage,Under Maintenance,384.56,W001,NULL,NULL
+SRW0030136,R541,26.55,46.52,13.81,General Storage,Occupied,488.15,W003,L00755,wayne.jones2611@gmail.com
+SRW0100137,R575,31.43,35.47,11.1,Cold Storage,Occupied,328.2,W010,L01557,nicole.rice7888@yahoo.com
+SRW0050138,R599,23.03,37.32,13.68,Cold Storage,Under Maintenance,201.64,W005,NULL,NULL
+SRW0070139,R677,47.69,5.0,5.43,Hazardous Materials Storage,Under Maintenance,399.8,W007,NULL,NULL
+SRW0100140,R910,22.49,14.0,5.83,Hazardous Materials Storage,Reserved,414.28,W010,L02095,gregory.sweeney2255@yahoo.com
+SRW0080141,R264,6.86,37.29,10.4,Cold Storage,Occupied,223.35,W008,L02582,julia.hensley8030@gmail.com
+SRW0060142,R230,41.3,30.31,6.12,Dry Storage,Available,282.19,W006,NULL,NULL
+SRW0050143,R635,43.88,40.54,3.41,Bulk Storage,Reserved,414.04,W005,L02857,elizabeth.cortez3563@hotmail.com
+SRW0100144,R692,42.82,21.39,9.8,General Storage,Under Maintenance,450.84,W010,NULL,NULL
+SRW0060145,R875,21.58,47.72,9.47,Bulk Storage,Reserved,445.84,W006,L00082,shawn.patterson1254@hotmail.com
+SRW0060146,R652,38.17,10.98,7.35,Cold Storage,Available,343.89,W006,NULL,NULL
+SRW0050147,R849,14.44,24.75,9.42,Cold Storage,Reserved,355.22,W005,L02710,roy.monroe2242@yahoo.com
+SRW0080148,R677,24.1,34.79,10.59,Cold Storage,Occupied,471.34,W008,L02948,bryan.wright9367@gmail.com
+SRW0040149,R892,18.98,37.96,13.83,Hazardous Materials Storage,Occupied,209.79,W004,L00060,sarah.mann5140@yahoo.com
+SRW0020150,R909,40.87,9.6,3.69,Dry Storage,Occupied,230.44,W002,L01898,meghan.sawyer8203@gmail.com
+SRW0010151,R306,5.66,26.61,3.6,Cold Storage,Occupied,380.8,W001,L01227,christine.moyer2157@yahoo.com
+SRW0090152,R368,6.79,26.62,14.75,Bulk Storage,Under Maintenance,251.31,W009,NULL,NULL
+SRW0090153,R971,5.27,31.16,6.59,Dry Storage,Reserved,242.56,W009,L02776,melissa.crane3947@yahoo.com
+SRW0070154,R896,17.16,44.95,3.46,Dry Storage,Under Maintenance,281.79,W007,NULL,NULL
+SRW0090155,R609,37.85,47.93,11.93,Bulk Storage,Reserved,129.5,W009,L01547,dustin.avery9512@gmail.com
+SRW0070156,R819,43.09,23.95,7.15,Cold Storage,Reserved,309.86,W007,L00811,dana.moore6713@gmail.com
+SRW0020157,R394,26.69,43.3,10.36,Bulk Storage,Occupied,397.46,W002,L01831,julie.townsend1762@hotmail.com
+SRW0010158,R861,11.28,35.64,13.8,General Storage,Under Maintenance,127.27,W001,NULL,NULL
+SRW0060159,R897,9.02,28.0,9.92,Cold Storage,Available,491.81,W006,NULL,NULL
+SRW0090160,R282,39.64,7.76,13.4,General Storage,Occupied,436.64,W009,L02266,austin.owens1158@gmail.com
+SRW0040161,R196,48.56,35.03,11.15,Dry Storage,Available,397.23,W004,NULL,NULL
+SRW0070162,R151,17.97,24.83,8.92,Cold Storage,Under Maintenance,402.27,W007,NULL,NULL
+SRW0030163,R825,46.96,39.39,7.16,Hazardous Materials Storage,Occupied,201.09,W003,L01170,valerie.harris6589@hotmail.com
+SRW0070164,R968,40.46,41.08,11.85,Dry Storage,Occupied,263.25,W007,L01485,carl.bryant4912@gmail.com
+SRW0070165,R971,9.16,47.7,9.67,Dry Storage,Reserved,211.84,W007,L02594,michael.kent24@gmail.com
+SRW0010166,R351,33.18,35.56,14.03,Bulk Storage,Reserved,400.77,W001,L01936,william.monroe3605@hotmail.com
+SRW0080167,R158,11.0,6.43,12.37,Bulk Storage,Available,259.88,W008,NULL,NULL
+SRW0070168,R427,24.19,25.88,3.79,Cold Storage,Reserved,245.15,W007,L01544,lisa.charles324@hotmail.com
+SRW0080169,R688,29.77,25.87,13.86,Cold Storage,Reserved,74.59,W008,L02015,kevin.james6124@hotmail.com
+SRW0010170,R242,34.69,11.15,5.85,Dry Storage,Available,65.32,W001,NULL,NULL
+SRW0070171,R863,10.19,41.64,8.29,Dry Storage,Under Maintenance,443.35,W007,NULL,NULL
+SRW0060172,R476,32.39,7.95,12.18,General Storage,Available,228.35,W006,NULL,NULL
+SRW0100173,R896,9.58,23.39,7.3,Cold Storage,Under Maintenance,476.67,W010,NULL,NULL
+SRW0080174,R243,49.53,23.53,14.9,Cold Storage,Occupied,172.28,W008,L02469,marc.johnson5882@hotmail.com
+SRW0060175,R530,15.16,9.73,9.3,Dry Storage,Occupied,439.26,W006,L00600,wanda.wong5258@hotmail.com
+SRW0060176,R860,40.67,20.91,8.2,Dry Storage,Reserved,93.33,W006,L02161,dylan.simmons7499@gmail.com
+SRW0100177,R799,13.77,32.87,13.44,Hazardous Materials Storage,Reserved,318.86,W010,L01266,jeremy.krause8549@hotmail.com
+SRW0100178,R418,22.72,49.19,4.27,Cold Storage,Available,385.75,W010,NULL,NULL
+SRW0070179,R539,23.6,22.75,8.52,General Storage,Occupied,149.2,W007,L00278,connor.ramsey4250@yahoo.com
+SRW0030180,R855,15.15,36.65,6.49,Cold Storage,Reserved,457.7,W003,L00632,christopher.zimmerman9402@yahoo.com
+SRW0020181,R309,21.34,37.08,8.59,General Storage,Reserved,100.79,W002,L01497,sherry.little7401@yahoo.com
+SRW0070182,R180,14.43,21.14,12.59,Dry Storage,Reserved,264.92,W007,L02621,brianna.johnson1602@hotmail.com
+SRW0020183,R613,29.65,16.35,6.53,Cold Storage,Reserved,337.88,W002,L01770,angela.hunter9327@yahoo.com
+SRW0100184,R144,6.2,26.47,14.79,Hazardous Materials Storage,Occupied,157.62,W010,L00336,douglas.hanson4478@yahoo.com
+SRW0070185,R299,12.94,38.64,14.64,General Storage,Reserved,401.1,W007,L01961,ronald.johnson2557@hotmail.com
+SRW0090186,R267,44.39,10.55,11.49,Bulk Storage,Reserved,190.19,W009,L01822,jill.copeland54@yahoo.com
+SRW0080187,R957,27.11,21.44,9.44,General Storage,Available,229.82,W008,NULL,NULL
+SRW0050188,R633,42.22,38.81,14.47,Bulk Storage,Occupied,418.89,W005,L00401,caroline.bradley680@gmail.com
+SRW0020189,R700,48.0,38.51,11.27,Dry Storage,Under Maintenance,436.04,W002,NULL,NULL
+SRW0040190,R734,31.87,49.4,13.27,Dry Storage,Under Maintenance,75.84,W004,NULL,NULL
+SRW0050191,R722,39.47,6.53,10.16,Hazardous Materials Storage,Occupied,311.02,W005,L02626,dawn.castaneda902@hotmail.com
+SRW0010192,R955,19.08,42.86,3.3,Bulk Storage,Under Maintenance,402.59,W001,NULL,NULL
+SRW0100193,R421,13.47,25.32,5.73,Dry Storage,Occupied,73.15,W010,L00986,melissa.gordon1659@hotmail.com
+SRW0020194,R436,41.09,39.76,11.76,Bulk Storage,Available,68.67,W002,NULL,NULL
+SRW0030195,R710,44.02,9.03,14.58,General Storage,Reserved,358.99,W003,L01265,stephanie.collins6011@yahoo.com
+SRW0040196,R504,43.47,29.32,7.59,Bulk Storage,Under Maintenance,318.59,W004,NULL,NULL
+SRW0070197,R615,16.75,17.6,5.32,Cold Storage,Available,452.31,W007,NULL,NULL
+SRW0030198,R402,7.98,25.33,4.67,Bulk Storage,Reserved,199.84,W003,L02193,john.taylor5153@yahoo.com
+SRW0100199,R380,46.95,48.48,14.45,General Storage,Available,56.02,W010,NULL,NULL
+SRW0080200,R694,23.88,37.59,9.56,Bulk Storage,Reserved,127.65,W008,L00893,wayne.craig8448@yahoo.com
+SRW0080201,R322,9.53,29.69,10.18,Hazardous Materials Storage,Occupied,51.06,W008,L01833,suzanne.ramirez786@hotmail.com
+SRW0070202,R540,35.19,27.58,10.06,Hazardous Materials Storage,Under Maintenance,82.69,W007,NULL,NULL
+SRW0010203,R252,22.17,7.03,10.34,General Storage,Under Maintenance,396.62,W001,NULL,NULL
+SRW0080204,R949,8.67,7.84,11.45,Cold Storage,Reserved,431.45,W008,L01978,joseph.wagner9277@hotmail.com
+SRW0030205,R813,37.86,25.02,5.52,Hazardous Materials Storage,Under Maintenance,183.34,W003,NULL,NULL
+SRW0020206,R547,43.75,27.39,7.48,Bulk Storage,Available,71.02,W002,NULL,NULL
+SRW0080207,R392,39.51,15.98,7.08,Cold Storage,Available,219.57,W008,NULL,NULL
+SRW0030208,R991,13.03,49.35,9.38,General Storage,Occupied,472.11,W003,L01889,jeremy.grant3818@yahoo.com
+SRW0020209,R978,6.83,26.44,8.29,General Storage,Available,135.68,W002,NULL,NULL
+SRW0060210,R278,33.27,37.91,6.58,Bulk Storage,Under Maintenance,489.63,W006,NULL,NULL
+SRW0010211,R251,40.34,30.38,6.53,Bulk Storage,Occupied,66.57,W001,L00271,jason.doyle7949@hotmail.com
+SRW0040212,R591,49.4,32.45,13.91,General Storage,Occupied,114.3,W004,L02280,edward.anderson5479@hotmail.com
+SRW0060213,R666,13.61,6.66,6.14,Hazardous Materials Storage,Reserved,459.26,W006,L00653,julie.valdez9080@gmail.com
+SRW0090214,R469,13.81,48.62,8.37,Bulk Storage,Reserved,136.81,W009,L01163,misty.jones1329@yahoo.com
+SRW0040215,R513,22.62,41.07,7.75,General Storage,Under Maintenance,278.04,W004,NULL,NULL
+SRW0070216,R320,20.61,48.54,8.25,Bulk Storage,Occupied,358.48,W007,L02961,christopher.franco3745@gmail.com
+SRW0060217,R726,38.53,11.61,3.02,General Storage,Available,95.24,W006,NULL,NULL
+SRW0020218,R348,22.88,17.07,10.54,General Storage,Under Maintenance,481.66,W002,NULL,NULL
+SRW0020219,R516,14.44,20.25,12.66,General Storage,Under Maintenance,193.71,W002,NULL,NULL
+SRW0060220,R107,13.86,14.06,8.97,Bulk Storage,Available,483.67,W006,NULL,NULL
+SRW0100221,R135,43.26,18.67,7.95,Hazardous Materials Storage,Occupied,203.39,W010,L02696,amanda.cole8244@hotmail.com
+SRW0050222,R894,22.91,8.0,10.62,Cold Storage,Under Maintenance,376.1,W005,NULL,NULL
+SRW0030223,R880,19.16,8.77,11.94,Dry Storage,Under Maintenance,241.39,W003,NULL,NULL
+SRW0090224,R811,42.14,7.36,4.08,Bulk Storage,Under Maintenance,329.27,W009,NULL,NULL
+SRW0050225,R538,46.03,16.15,5.0,General Storage,Available,207.16,W005,NULL,NULL
+SRW0040226,R179,17.58,23.86,13.44,Dry Storage,Under Maintenance,482.82,W004,NULL,NULL
+SRW0020227,R376,19.43,47.73,5.44,General Storage,Reserved,407.29,W002,L00021,anthony.garcia4516@yahoo.com
+SRW0060228,R943,26.58,38.86,11.0,Bulk Storage,Occupied,280.25,W006,L01496,stephanie.collins6011@yahoo.com
+SRW0030229,R308,40.47,41.8,9.2,Cold Storage,Under Maintenance,412.26,W003,NULL,NULL
+SRW0010230,R192,35.27,9.74,12.09,Dry Storage,Reserved,366.54,W001,L01780,jose.hunt1574@yahoo.com
+SRW0100231,R990,39.41,25.08,3.43,General Storage,Occupied,209.56,W010,L02480,julie.townsend1762@hotmail.com
+SRW0080232,R170,21.16,20.14,11.63,Bulk Storage,Occupied,375.89,W008,L02208,christian.fisher9026@yahoo.com
+SRW0010233,R913,22.22,27.84,12.79,Dry Storage,Under Maintenance,185.13,W001,NULL,NULL
+SRW0040234,R766,46.19,26.12,11.56,Dry Storage,Reserved,473.94,W004,L01547,dustin.avery9512@gmail.com
+SRW0060235,R746,42.28,36.55,5.33,Dry Storage,Available,173.93,W006,NULL,NULL
+SRW0100236,R190,39.65,39.04,14.57,Cold Storage,Occupied,105.59,W010,L02657,jessica.wilkerson6955@yahoo.com
+SRW0080237,R320,8.73,30.91,4.18,Bulk Storage,Under Maintenance,385.05,W008,NULL,NULL
+SRW0040238,R559,42.35,42.09,14.22,Dry Storage,Available,326.68,W004,NULL,NULL
+SRW0020239,R120,22.94,47.66,10.45,Dry Storage,Reserved,236.75,W002,L00710,krista.wolf8544@hotmail.com
+SRW0020240,R554,16.41,44.75,9.2,Dry Storage,Occupied,398.08,W002,L02757,sarah.lowe1975@hotmail.com
+SRW0020241,R699,34.72,49.32,5.8,Cold Storage,Under Maintenance,489.77,W002,NULL,NULL
+SRW0050242,R910,26.71,26.58,7.52,Dry Storage,Reserved,111.21,W005,L02962,john.lester7973@yahoo.com
+SRW0100243,R603,11.81,15.22,4.91,General Storage,Occupied,259.24,W010,L00008,brian.curtis8843@gmail.com
+SRW0030244,R721,29.81,21.05,5.24,Dry Storage,Available,251.23,W003,NULL,NULL
+SRW0010245,R265,43.51,9.43,14.12,Hazardous Materials Storage,Occupied,270.84,W001,L00768,danielle.orr2403@hotmail.com
+SRW0100246,R111,21.38,5.1,7.64,Cold Storage,Available,376.81,W010,NULL,NULL
+SRW0100247,R688,22.21,44.65,8.55,Hazardous Materials Storage,Under Maintenance,271.93,W010,NULL,NULL
+SRW0050248,R857,35.63,47.61,13.1,Dry Storage,Available,136.64,W005,NULL,NULL
+SRW0010249,R650,38.28,44.13,8.22,General Storage,Available,203.89,W001,NULL,NULL
+SRW0030250,R733,35.88,25.88,14.97,General Storage,Occupied,211.37,W003,L00854,keith.randolph4447@yahoo.com
+SRW0040251,R345,18.45,37.01,9.47,Bulk Storage,Occupied,139.1,W004,L02876,chad.reynolds5407@yahoo.com
+SRW0090252,R201,14.17,30.06,5.27,Dry Storage,Under Maintenance,196.13,W009,NULL,NULL
+SRW0010253,R749,33.52,15.74,9.84,Cold Storage,Under Maintenance,119.3,W001,NULL,NULL
+SRW0030254,R784,27.15,42.09,11.26,Dry Storage,Occupied,114.87,W003,L00748,melissa.hernandez2500@gmail.com
+SRW0050255,R595,10.49,13.47,8.57,General Storage,Under Maintenance,105.29,W005,NULL,NULL
+SRW0020256,R474,37.86,12.65,3.88,Hazardous Materials Storage,Available,132.59,W002,NULL,NULL
+SRW0050257,R593,8.11,33.38,3.21,Dry Storage,Available,322.64,W005,NULL,NULL
+SRW0020258,R621,10.47,13.49,14.21,Dry Storage,Occupied,138.11,W002,L01422,joseph.schwartz5631@gmail.com
+SRW0030259,R790,24.47,47.72,6.86,Bulk Storage,Reserved,52.99,W003,L02699,michael.kent24@gmail.com
+SRW0090260,R450,34.03,49.65,5.13,Dry Storage,Under Maintenance,491.97,W009,NULL,NULL
+SRW0020261,R217,45.89,32.39,9.15,Cold Storage,Under Maintenance,59.45,W002,NULL,NULL
+SRW0090262,R351,36.18,43.13,5.51,Dry Storage,Under Maintenance,85.61,W009,NULL,NULL
+SRW0060263,R880,22.86,12.97,13.07,Cold Storage,Under Maintenance,484.44,W006,NULL,NULL
+SRW0080264,R644,10.08,13.28,13.05,Hazardous Materials Storage,Occupied,238.15,W008,L00126,jeff.stewart9891@yahoo.com
+SRW0050265,R271,29.03,32.33,12.94,Hazardous Materials Storage,Under Maintenance,190.91,W005,NULL,NULL
+SRW0010266,R528,6.22,22.22,3.01,Dry Storage,Under Maintenance,113.74,W001,NULL,NULL
+SRW0040267,R859,16.51,35.31,7.77,Cold Storage,Under Maintenance,274.91,W004,NULL,NULL
+SRW0030268,R678,38.58,13.59,11.8,General Storage,Under Maintenance,438.37,W003,NULL,NULL
+SRW0080269,R608,18.73,29.51,6.94,Dry Storage,Under Maintenance,248.48,W008,NULL,NULL
+SRW0040270,R994,10.46,27.99,14.73,General Storage,Available,54.51,W004,NULL,NULL
+SRW0020271,R911,49.77,7.95,9.2,Hazardous Materials Storage,Under Maintenance,252.31,W002,NULL,NULL
+SRW0050272,R100,44.17,8.62,4.32,Hazardous Materials Storage,Reserved,408.24,W005,L01751,joseph.velazquez3487@yahoo.com
+SRW0100273,R110,21.97,27.67,4.01,Hazardous Materials Storage,Occupied,423.37,W010,L02373,patty.wilson2708@gmail.com
+SRW0100274,R619,39.67,37.64,9.92,General Storage,Available,472.67,W010,NULL,NULL
+SRW0060275,R313,16.11,30.49,14.44,Dry Storage,Under Maintenance,70.24,W006,NULL,NULL
+SRW0040276,R193,45.1,12.87,13.88,General Storage,Under Maintenance,84.73,W004,NULL,NULL
+SRW0050277,R690,31.32,7.34,10.95,Bulk Storage,Available,232.92,W005,NULL,NULL
+SRW0080278,R248,45.96,22.76,12.16,Hazardous Materials Storage,Under Maintenance,406.1,W008,NULL,NULL
+SRW0020279,R563,42.88,27.09,11.49,Dry Storage,Reserved,459.53,W002,L01360,jennifer.sherman3284@yahoo.com
+SRW0070280,R938,24.43,47.21,14.87,General Storage,Occupied,337.29,W007,L02939,annette.singh6300@yahoo.com
+SRW0020281,R686,37.48,16.4,5.96,Bulk Storage,Reserved,499.57,W002,L01654,kenneth.esparza8325@hotmail.com
+SRW0100282,R533,41.86,22.18,8.13,Dry Storage,Occupied,307.08,W010,L00178,stanley.delacruz7466@gmail.com
+SRW0060283,R561,18.69,47.54,9.7,Dry Storage,Reserved,250.31,W006,L00249,debra.adams4491@yahoo.com
+SRW0020284,R946,16.0,9.04,6.51,Bulk Storage,Reserved,293.97,W002,L01177,anthony.villa5904@gmail.com
+SRW0040285,R985,29.76,48.06,11.05,Hazardous Materials Storage,Under Maintenance,406.56,W004,NULL,NULL
+SRW0030286,R855,28.16,15.41,9.55,General Storage,Available,472.85,W003,NULL,NULL
+SRW0050287,R328,8.39,41.52,4.82,Hazardous Materials Storage,Under Maintenance,404.74,W005,NULL,NULL
+SRW0080288,R826,39.85,32.53,13.86,Hazardous Materials Storage,Reserved,279.82,W008,L02864,thomas.nelson3844@gmail.com
+SRW0080289,R281,42.09,27.05,9.36,Hazardous Materials Storage,Reserved,262.5,W008,L00620,rita.smith6253@hotmail.com
+SRW0070290,R911,32.86,29.31,14.82,General Storage,Occupied,494.99,W007,L02116,shane.sparks7219@hotmail.com
+SRW0060291,R774,31.22,5.49,10.77,Bulk Storage,Occupied,477.26,W006,L00677,erica.white9758@hotmail.com
+SRW0090292,R778,38.83,10.3,12.38,General Storage,Occupied,405.35,W009,L00621,gary.chavez6864@hotmail.com
+SRW0050293,R519,15.87,24.01,7.19,Bulk Storage,Occupied,468.48,W005,L02308,kimberly.graham6658@gmail.com
+SRW0050294,R504,25.49,11.63,12.15,Hazardous Materials Storage,Occupied,382.38,W005,L01796,deanna.morrison7578@gmail.com
+SRW0100295,R623,20.87,37.27,11.33,Hazardous Materials Storage,Occupied,221.99,W010,L02466,jennifer.carter7046@hotmail.com
+SRW0030296,R345,33.29,12.56,6.8,Bulk Storage,Under Maintenance,169.59,W003,NULL,NULL
+SRW0060297,R171,25.34,43.69,14.85,General Storage,Occupied,119.53,W006,L00075,martha.vasquez3954@gmail.com
+SRW0040298,R760,48.68,30.1,3.63,Hazardous Materials Storage,Reserved,88.12,W004,L00571,aaron.howard8940@gmail.com
+SRW0090299,R642,16.44,22.2,10.61,Cold Storage,Occupied,309.26,W009,L02127,carolyn.jones9001@yahoo.com
+SRW0010300,R720,33.73,42.94,11.0,Dry Storage,Reserved,117.83,W001,L01823,shelley.nichols4176@hotmail.com
+SRW0010301,R591,32.63,35.17,3.44,Dry Storage,Under Maintenance,495.52,W001,NULL,NULL
+SRW0070302,R655,42.54,14.18,7.71,Bulk Storage,Occupied,123.8,W007,L02717,loretta.moore7064@yahoo.com
+SRW0090303,R783,15.11,35.73,11.34,General Storage,Under Maintenance,208.64,W009,NULL,NULL
+SRW0030304,R226,11.2,6.08,10.22,General Storage,Occupied,144.59,W003,L01308,harold.gutierrez4639@gmail.com
+SRW0030305,R327,31.73,26.63,7.57,General Storage,Occupied,58.48,W003,L02073,luis.melton279@gmail.com
+SRW0010306,R273,41.0,5.7,11.71,Hazardous Materials Storage,Occupied,154.16,W001,L00992,rachel.pham6440@gmail.com
+SRW0080307,R991,45.96,16.32,11.77,Hazardous Materials Storage,Reserved,355.0,W008,L02284,nathan.porter6585@gmail.com
+SRW0050308,R800,17.94,19.54,12.6,Hazardous Materials Storage,Available,429.26,W005,NULL,NULL
+SRW0020309,R647,20.14,27.41,9.35,General Storage,Under Maintenance,358.61,W002,NULL,NULL
+SRW0040310,R774,46.16,26.89,9.01,General Storage,Available,282.6,W004,NULL,NULL
+SRW0070311,R597,37.52,22.21,3.83,Cold Storage,Available,319.98,W007,NULL,NULL
+SRW0100312,R699,9.53,33.42,3.91,Hazardous Materials Storage,Reserved,341.25,W010,L01297,sarah.donaldson9521@hotmail.com
+SRW0020313,R219,43.06,30.88,7.43,Bulk Storage,Available,119.43,W002,NULL,NULL
+SRW0030314,R516,23.06,37.28,14.22,Dry Storage,Available,52.26,W003,NULL,NULL
+SRW0050315,R524,40.99,44.07,12.58,Dry Storage,Reserved,321.92,W005,L02729,david.roman5568@yahoo.com
+SRW0010316,R781,19.3,37.05,6.02,Bulk Storage,Reserved,370.48,W001,L02847,julie.welch4337@yahoo.com
+SRW0050317,R294,47.07,37.42,11.28,Hazardous Materials Storage,Reserved,153.58,W005,L00632,christopher.zimmerman9402@yahoo.com
+SRW0080318,R114,11.98,12.45,5.5,Hazardous Materials Storage,Available,486.99,W008,NULL,NULL
+SRW0090319,R684,27.52,42.26,6.62,Bulk Storage,Available,225.88,W009,NULL,NULL
+SRW0080320,R948,44.07,17.16,12.78,Bulk Storage,Under Maintenance,481.4,W008,NULL,NULL
+SRW0090321,R235,20.62,6.8,14.24,General Storage,Occupied,487.1,W009,L02102,emma.cox5@yahoo.com
+SRW0010322,R666,27.99,29.17,13.09,General Storage,Occupied,141.21,W001,L01842,jose.armstrong4599@gmail.com
+SRW0030323,R869,43.25,16.5,8.35,Hazardous Materials Storage,Occupied,290.24,W003,L00773,valerie.schmidt3093@gmail.com
+SRW0080324,R525,49.34,37.87,7.65,Bulk Storage,Reserved,413.48,W008,L01415,william.burton7309@yahoo.com
+SRW0080325,R908,36.11,16.29,11.97,Cold Storage,Under Maintenance,319.12,W008,NULL,NULL
+SRW0070326,R412,33.64,34.24,7.82,Dry Storage,Under Maintenance,361.48,W007,NULL,NULL
+SRW0070327,R846,28.58,38.64,6.01,General Storage,Available,208.17,W007,NULL,NULL
+SRW0060328,R923,42.22,44.34,4.37,Hazardous Materials Storage,Available,354.18,W006,NULL,NULL
+SRW0080329,R308,41.66,29.78,9.61,General Storage,Under Maintenance,367.83,W008,NULL,NULL
+SRW0050330,R879,25.27,13.51,13.78,Dry Storage,Occupied,366.18,W005,L01589,tammy.duncan8619@hotmail.com
+SRW0020331,R321,24.6,21.22,10.85,General Storage,Under Maintenance,243.11,W002,NULL,NULL
+SRW0010332,R521,16.49,48.99,10.07,Dry Storage,Under Maintenance,321.12,W001,NULL,NULL
+SRW0080333,R773,8.35,24.57,9.58,General Storage,Under Maintenance,75.73,W008,NULL,NULL
+SRW0040334,R975,7.51,17.73,6.83,Hazardous Materials Storage,Reserved,168.09,W004,L00208,peggy.carter9743@yahoo.com
+SRW0020335,R830,33.34,15.71,9.93,Dry Storage,Reserved,234.59,W002,L02506,sara.james3627@gmail.com
+SRW0030336,R385,48.76,46.09,8.35,General Storage,Reserved,393.91,W003,L02418,luis.melton279@gmail.com
+SRW0090337,R589,9.26,43.38,8.47,Cold Storage,Under Maintenance,412.78,W009,NULL,NULL
+SRW0090338,R417,38.92,36.34,12.93,General Storage,Reserved,437.95,W009,L01207,pamela.miller4529@yahoo.com
+SRW0020339,R786,48.22,16.39,9.56,Dry Storage,Available,431.23,W002,NULL,NULL
+SRW0020340,R448,39.9,44.6,5.13,Bulk Storage,Reserved,226.86,W002,L02966,matthew.jones1929@gmail.com
+SRW0010341,R192,43.85,46.23,11.92,General Storage,Available,251.76,W001,NULL,NULL
+SRW0070342,R503,43.83,14.28,11.67,Hazardous Materials Storage,Available,417.6,W007,NULL,NULL
+SRW0090343,R348,44.78,20.35,3.74,Cold Storage,Reserved,256.99,W009,L02784,mike.smith4699@hotmail.com
+SRW0100344,R802,24.22,24.37,14.54,Dry Storage,Reserved,121.6,W010,L02422,keith.hart3181@yahoo.com
+SRW0030345,R396,44.43,23.74,4.29,Bulk Storage,Under Maintenance,266.12,W003,NULL,NULL
+SRW0100346,R567,18.1,27.66,14.85,Hazardous Materials Storage,Reserved,118.96,W010,L02835,roger.gray1389@yahoo.com
+SRW0100347,R771,10.46,23.31,6.89,Cold Storage,Occupied,218.79,W010,L02436,derrick.moreno1538@yahoo.com
+SRW0060348,R358,24.87,37.32,7.34,Cold Storage,Available,436.34,W006,NULL,NULL
+SRW0070349,R361,31.84,11.02,9.91,Bulk Storage,Under Maintenance,366.82,W007,NULL,NULL
+SRW0080350,R749,20.72,42.18,12.57,Dry Storage,Available,206.02,W008,NULL,NULL
+SRW0020351,R723,14.77,12.58,7.2,Dry Storage,Occupied,368.55,W002,L00190,katie.perkins7143@yahoo.com
+SRW0080352,R233,45.79,19.82,13.75,Hazardous Materials Storage,Available,70.23,W008,NULL,NULL
+SRW0030353,R340,23.16,30.94,13.27,Dry Storage,Available,348.29,W003,NULL,NULL
+SRW0060354,R914,25.77,47.2,13.55,Dry Storage,Available,157.92,W006,NULL,NULL
+SRW0040355,R921,5.04,40.06,3.86,Dry Storage,Under Maintenance,82.19,W004,NULL,NULL
+SRW0090356,R981,43.26,27.53,7.21,Hazardous Materials Storage,Available,266.89,W009,NULL,NULL
+SRW0070357,R108,32.56,24.45,11.7,Bulk Storage,Under Maintenance,203.14,W007,NULL,NULL
+SRW0060358,R267,13.57,24.61,13.55,General Storage,Under Maintenance,101.58,W006,NULL,NULL
+SRW0100359,R104,45.27,8.94,9.41,General Storage,Occupied,63.07,W010,L00703,christine.hardy5641@yahoo.com
+SRW0060360,R609,49.57,25.73,7.34,Dry Storage,Under Maintenance,360.84,W006,NULL,NULL
+SRW0050361,R144,47.09,24.86,5.21,Cold Storage,Occupied,125.83,W005,L02339,juan.anthony9025@hotmail.com
+SRW0030362,R390,45.67,23.25,13.82,General Storage,Occupied,432.19,W003,L02996,eric.giles9148@gmail.com
+SRW0080363,R852,12.79,42.66,9.94,Bulk Storage,Occupied,419.63,W008,L01891,max.ferguson2640@gmail.com
+SRW0100364,R296,6.49,49.82,7.71,Cold Storage,Reserved,287.5,W010,L02456,christopher.forbes6522@hotmail.com
+SRW0030365,R336,42.45,37.11,5.76,Cold Storage,Available,383.24,W003,NULL,NULL
+SRW0020366,R820,18.98,17.23,9.73,Dry Storage,Occupied,134.71,W002,L00957,jennifer.gates3025@gmail.com
+SRW0020367,R554,40.68,17.1,9.34,Bulk Storage,Available,229.85,W002,NULL,NULL
+SRW0050368,R952,8.15,14.42,9.27,General Storage,Occupied,341.12,W005,L02554,michael.hoffman9431@gmail.com
+SRW0050369,R776,20.51,19.23,14.25,Hazardous Materials Storage,Under Maintenance,135.54,W005,NULL,NULL
+SRW0010370,R654,30.72,33.63,5.88,Cold Storage,Reserved,161.37,W001,L02721,kim.smith9859@yahoo.com
+SRW0070371,R458,49.35,28.37,4.23,General Storage,Reserved,229.82,W007,L01222,robert.rose771@gmail.com
+SRW0060372,R680,42.84,35.59,6.37,Dry Storage,Occupied,389.2,W006,L02804,tricia.west2779@hotmail.com
+SRW0090373,R901,26.04,24.11,6.47,Cold Storage,Reserved,424.79,W009,L01488,beth.barnes3360@gmail.com
+SRW0080374,R578,12.95,23.31,12.01,General Storage,Under Maintenance,85.88,W008,NULL,NULL
+SRW0080375,R528,8.75,5.77,14.13,Hazardous Materials Storage,Under Maintenance,360.3,W008,NULL,NULL
+SRW0030376,R867,38.63,48.53,13.7,Cold Storage,Reserved,453.46,W003,L01468,ashley.gibson862@hotmail.com
+SRW0020377,R922,45.31,38.91,12.75,Hazardous Materials Storage,Available,247.91,W002,NULL,NULL
+SRW0040378,R749,35.07,35.7,12.8,Bulk Storage,Reserved,86.16,W004,L01303,katelyn.wilson5130@hotmail.com
+SRW0020379,R199,23.67,31.46,7.76,Dry Storage,Available,203.64,W002,NULL,NULL
+SRW0050380,R949,34.96,43.3,8.69,Bulk Storage,Occupied,405.65,W005,L02410,angela.horn8858@yahoo.com
+SRW0060381,R352,5.43,14.58,6.8,General Storage,Under Maintenance,104.36,W006,NULL,NULL
+SRW0070382,R893,20.41,23.46,7.78,Cold Storage,Under Maintenance,493.7,W007,NULL,NULL
+SRW0100383,R126,10.87,41.22,11.87,General Storage,Under Maintenance,244.79,W010,NULL,NULL
+SRW0040384,R253,49.95,12.0,11.12,Cold Storage,Under Maintenance,277.58,W004,NULL,NULL
+SRW0070385,R547,30.6,21.39,10.23,Bulk Storage,Reserved,419.8,W007,L02528,gloria.johnson2042@gmail.com
+SRW0040386,R248,16.78,27.96,4.86,Bulk Storage,Reserved,214.22,W004,L02922,megan.griffin9214@hotmail.com
+SRW0030387,R649,9.43,6.66,5.02,Hazardous Materials Storage,Reserved,353.64,W003,L00636,shane.barnett5119@hotmail.com
+SRW0040388,R674,15.96,39.37,7.87,Hazardous Materials Storage,Occupied,443.54,W004,L01147,elizabeth.braun1657@gmail.com
+SRW0060389,R182,48.36,40.42,13.8,Cold Storage,Under Maintenance,175.9,W006,NULL,NULL
+SRW0010390,R747,23.98,40.59,4.82,Dry Storage,Reserved,379.89,W001,L02103,mia.maldonado3007@gmail.com
+SRW0090391,R629,24.39,21.47,11.36,Dry Storage,Available,360.67,W009,NULL,NULL
+SRW0080392,R278,23.8,45.89,12.34,Bulk Storage,Reserved,444.82,W008,L00832,jason.torres5686@gmail.com
+SRW0100393,R791,29.33,25.48,11.0,Cold Storage,Available,228.73,W010,NULL,NULL
+SRW0080394,R717,31.6,13.67,8.84,Hazardous Materials Storage,Under Maintenance,109.78,W008,NULL,NULL
+SRW0040395,R471,41.86,30.29,14.54,Bulk Storage,Reserved,110.74,W004,L01393,steven.miller9731@gmail.com
+SRW0010396,R280,28.43,25.82,10.59,Bulk Storage,Reserved,257.19,W001,L02543,sabrina.rogers4671@yahoo.com
+SRW0070397,R980,24.29,13.53,4.48,Cold Storage,Occupied,96.69,W007,L02678,jessica.rodriguez376@gmail.com
+SRW0090398,R124,44.02,13.69,4.21,Hazardous Materials Storage,Available,431.05,W009,NULL,NULL
+SRW0050399,R193,7.0,44.2,14.71,Hazardous Materials Storage,Reserved,134.92,W005,L00739,herbert.cook5562@hotmail.com
+SRW0080400,R138,27.84,20.23,3.84,Cold Storage,Occupied,231.45,W008,L02928,pamela.anderson8637@hotmail.com
+SRW0050401,R817,19.32,6.89,5.24,General Storage,Under Maintenance,359.02,W005,NULL,NULL
+SRW0090402,R377,20.59,31.5,13.49,Dry Storage,Occupied,422.97,W009,L00849,michele.avila4273@hotmail.com
+SRW0050403,R336,10.49,11.05,10.07,Cold Storage,Occupied,179.45,W005,L00068,luis.ramirez6944@yahoo.com
+SRW0050404,R194,26.34,41.92,12.55,Hazardous Materials Storage,Available,290.62,W005,NULL,NULL
+SRW0090405,R536,38.74,40.95,11.24,Bulk Storage,Available,158.54,W009,NULL,NULL
+SRW0070406,R621,22.65,24.63,14.39,Dry Storage,Under Maintenance,116.21,W007,NULL,NULL
+SRW0090407,R348,32.63,40.04,7.89,Dry Storage,Available,469.16,W009,NULL,NULL
+SRW0090408,R515,22.15,6.95,11.03,General Storage,Under Maintenance,164.95,W009,NULL,NULL
+SRW0020409,R144,10.37,38.43,5.76,General Storage,Under Maintenance,329.83,W002,NULL,NULL
+SRW0070410,R457,28.05,38.85,10.76,Bulk Storage,Under Maintenance,168.62,W007,NULL,NULL
+SRW0030411,R814,38.7,39.43,14.91,Dry Storage,Reserved,469.08,W003,L00174,carla.smith4134@gmail.com
+SRW0020412,R841,48.83,16.37,4.21,Hazardous Materials Storage,Available,89.61,W002,NULL,NULL
+SRW0050413,R943,35.78,14.37,7.92,Hazardous Materials Storage,Reserved,234.2,W005,L01666,bryan.wright9367@gmail.com
+SRW0100414,R664,23.71,36.31,14.09,Hazardous Materials Storage,Under Maintenance,420.9,W010,NULL,NULL
+SRW0070415,R521,45.88,35.45,9.83,Cold Storage,Available,176.35,W007,NULL,NULL
+SRW0100416,R778,6.39,22.03,4.06,Cold Storage,Available,82.7,W010,NULL,NULL
+SRW0030417,R725,17.21,39.46,5.74,Hazardous Materials Storage,Available,478.16,W003,NULL,NULL
+SRW0050418,R559,11.17,7.93,6.88,Dry Storage,Reserved,450.56,W005,L01805,paul.lee7088@yahoo.com
+SRW0050419,R827,13.19,45.59,6.67,Dry Storage,Reserved,425.84,W005,L01312,tristan.arnold5516@gmail.com
+SRW0020420,R644,47.31,43.03,4.58,Cold Storage,Available,401.0,W002,NULL,NULL
+SRW0010421,R327,19.68,28.26,11.37,Bulk Storage,Reserved,79.88,W001,L02793,laura.brown3568@hotmail.com
+SRW0010422,R656,21.02,45.29,7.57,General Storage,Occupied,409.91,W001,L02795,jeremy.curtis4737@hotmail.com
+SRW0050423,R308,45.42,46.62,10.19,Bulk Storage,Occupied,311.5,W005,L00162,brenda.hancock9089@yahoo.com
+SRW0100424,R796,12.06,15.18,10.44,Dry Storage,Reserved,253.59,W010,L02762,jesse.coleman111@gmail.com
+SRW0010425,R346,45.83,38.2,12.46,General Storage,Available,242.25,W001,NULL,NULL
+SRW0070426,R229,19.3,13.23,7.22,General Storage,Available,325.18,W007,NULL,NULL
+SRW0060427,R793,37.91,10.54,8.72,General Storage,Occupied,299.4,W006,L02888,james.fletcher9835@yahoo.com
+SRW0030428,R920,11.42,32.32,8.54,Cold Storage,Under Maintenance,259.92,W003,NULL,NULL
+SRW0040429,R656,13.4,11.02,11.26,Bulk Storage,Under Maintenance,122.21,W004,NULL,NULL
+SRW0060430,R943,9.29,20.8,10.74,Dry Storage,Available,181.56,W006,NULL,NULL
+SRW0040431,R632,46.89,22.19,8.3,General Storage,Available,392.24,W004,NULL,NULL
+SRW0010432,R712,24.91,19.14,13.15,Hazardous Materials Storage,Occupied,184.91,W001,L00034,james.castillo471@hotmail.com
+SRW0020433,R462,45.6,45.36,10.01,General Storage,Reserved,279.22,W002,L00715,roger.shannon9161@yahoo.com
+SRW0030434,R315,37.03,26.32,5.6,General Storage,Available,56.44,W003,NULL,NULL
+SRW0020435,R301,28.07,22.02,10.01,Bulk Storage,Under Maintenance,112.25,W002,NULL,NULL
+SRW0090436,R489,48.96,41.76,7.77,Bulk Storage,Available,442.1,W009,NULL,NULL
+SRW0020437,R727,5.82,34.73,14.86,Hazardous Materials Storage,Available,177.21,W002,NULL,NULL
+SRW0100438,R251,7.71,44.62,7.81,Dry Storage,Under Maintenance,83.44,W010,NULL,NULL
+SRW0020439,R959,43.93,13.76,11.38,Hazardous Materials Storage,Occupied,141.63,W002,L02192,julie.gordon5977@yahoo.com
+SRW0050440,R262,10.07,45.76,8.53,Hazardous Materials Storage,Available,418.57,W005,NULL,NULL
+SRW0070441,R331,19.27,17.28,9.09,Bulk Storage,Under Maintenance,397.33,W007,NULL,NULL
+SRW0030442,R997,25.07,49.05,14.81,Bulk Storage,Available,290.5,W003,NULL,NULL
+SRW0060443,R615,46.13,23.67,9.16,Dry Storage,Under Maintenance,411.6,W006,NULL,NULL
+SRW0060444,R882,29.4,36.83,7.79,Cold Storage,Available,293.72,W006,NULL,NULL
+SRW0050445,R492,33.36,9.36,7.73,Bulk Storage,Under Maintenance,349.73,W005,NULL,NULL
+SRW0050446,R801,15.23,38.92,6.44,General Storage,Under Maintenance,470.64,W005,NULL,NULL
+SRW0030447,R678,25.04,44.45,7.46,Dry Storage,Reserved,78.93,W003,L00060,sarah.mann5140@yahoo.com
+SRW0030448,R895,24.83,16.08,10.36,Cold Storage,Reserved,188.27,W003,L01699,valerie.newman5125@yahoo.com
+SRW0030449,R333,21.33,38.31,12.46,General Storage,Occupied,314.55,W003,L01944,christopher.franco3745@gmail.com
+SRW0050450,R732,47.35,35.88,8.5,Cold Storage,Under Maintenance,194.56,W005,NULL,NULL
+SRW0020451,R202,22.01,27.93,10.74,Dry Storage,Under Maintenance,217.81,W002,NULL,NULL
+SRW0090452,R135,45.41,42.36,3.97,Bulk Storage,Under Maintenance,388.02,W009,NULL,NULL
+SRW0040453,R832,12.12,46.36,12.78,Bulk Storage,Occupied,194.56,W004,L00520,lisa.clark5204@hotmail.com
+SRW0080454,R213,8.15,25.29,13.05,General Storage,Under Maintenance,294.31,W008,NULL,NULL
+SRW0070455,R442,25.17,30.73,7.06,Bulk Storage,Available,149.73,W007,NULL,NULL
+SRW0030456,R285,45.94,36.63,3.82,General Storage,Occupied,369.01,W003,L01153,scott.wallace7500@gmail.com
+SRW0050457,R391,49.54,23.65,10.1,Cold Storage,Under Maintenance,386.05,W005,NULL,NULL
+SRW0070458,R127,48.83,6.43,5.0,Dry Storage,Occupied,432.94,W007,L00548,alicia.mclean9284@gmail.com
+SRW0040459,R856,28.76,49.81,8.14,Cold Storage,Under Maintenance,375.14,W004,NULL,NULL
+SRW0090460,R377,32.51,25.12,8.85,Hazardous Materials Storage,Available,174.43,W009,NULL,NULL
+SRW0030461,R838,15.36,14.25,11.79,Hazardous Materials Storage,Available,400.36,W003,NULL,NULL
+SRW0030462,R131,35.7,30.83,5.44,Cold Storage,Under Maintenance,147.43,W003,NULL,NULL
+SRW0020463,R258,11.98,17.04,11.17,Cold Storage,Available,369.56,W002,NULL,NULL
+SRW0090464,R110,32.78,11.7,8.6,Hazardous Materials Storage,Under Maintenance,113.47,W009,NULL,NULL
+SRW0030465,R436,45.42,27.36,7.7,Dry Storage,Occupied,289.12,W003,L00948,charles.johnson6380@yahoo.com
+SRW0050466,R509,23.36,20.85,11.75,Hazardous Materials Storage,Under Maintenance,95.58,W005,NULL,NULL
+SRW0070467,R421,16.98,49.68,7.72,Bulk Storage,Under Maintenance,60.95,W007,NULL,NULL
+SRW0070468,R673,30.25,41.11,6.88,Bulk Storage,Available,414.19,W007,NULL,NULL
+SRW0030469,R651,11.32,8.92,8.43,General Storage,Reserved,418.19,W003,L00332,whitney.stephens7674@gmail.com
+SRW0050470,R745,22.35,16.83,13.64,General Storage,Occupied,81.88,W005,L00726,angela.holloway5352@hotmail.com
+SRW0020471,R261,18.4,12.41,3.23,Bulk Storage,Reserved,281.83,W002,L00722,james.walsh5302@yahoo.com
+SRW0020472,R349,40.44,24.31,4.33,Hazardous Materials Storage,Under Maintenance,422.77,W002,NULL,NULL
+SRW0090473,R511,36.6,43.32,6.72,Cold Storage,Reserved,178.97,W009,L01016,gerald.lewis5376@hotmail.com
+SRW0070474,R610,41.03,6.41,10.52,Cold Storage,Occupied,62.32,W007,L02177,rachael.martinez7237@gmail.com
+SRW0050475,R154,49.08,29.05,4.55,Dry Storage,Occupied,127.24,W005,L01571,emma.hatfield68@yahoo.com
+SRW0040476,R829,20.75,33.4,11.39,General Storage,Under Maintenance,265.47,W004,NULL,NULL
+SRW0070477,R995,46.81,14.74,8.55,Dry Storage,Reserved,361.2,W007,L01360,jennifer.sherman3284@yahoo.com
+SRW0030478,R680,30.65,46.42,12.17,Dry Storage,Available,210.47,W003,NULL,NULL
+SRW0070479,R726,8.45,26.63,14.1,General Storage,Available,144.45,W007,NULL,NULL
+SRW0080480,R433,35.84,21.6,11.65,Dry Storage,Reserved,368.27,W008,L00937,brian.ayala2599@hotmail.com
+SRW0080481,R267,27.29,15.06,11.27,Hazardous Materials Storage,Reserved,340.86,W008,L02343,gregory.knight678@hotmail.com
+SRW0060482,R152,30.37,42.15,6.31,Cold Storage,Occupied,51.86,W006,L01342,jessica.johnson278@gmail.com
+SRW0020483,R476,33.73,36.1,3.86,Bulk Storage,Under Maintenance,122.14,W002,NULL,NULL
+SRW0070484,R379,12.15,11.9,9.92,Dry Storage,Occupied,316.55,W007,L02756,michelle.velasquez3939@yahoo.com
+SRW0040485,R233,35.57,43.22,4.65,Cold Storage,Under Maintenance,395.71,W004,NULL,NULL
+SRW0090486,R898,29.89,27.93,13.84,Cold Storage,Occupied,497.84,W009,L02053,robert.ortiz727@gmail.com
+SRW0040487,R960,36.07,17.76,8.45,Cold Storage,Occupied,312.09,W004,L02158,robert.williams5403@hotmail.com
+SRW0020488,R329,29.9,44.04,6.8,Hazardous Materials Storage,Under Maintenance,236.92,W002,NULL,NULL
+SRW0040489,R999,45.09,17.4,13.66,Cold Storage,Reserved,374.71,W004,L00644,brian.matthews1924@yahoo.com
+SRW0020490,R461,6.46,8.17,12.83,Cold Storage,Occupied,87.23,W002,L02602,morgan.hall3063@gmail.com
+SRW0040491,R904,41.73,36.38,12.39,Hazardous Materials Storage,Occupied,488.33,W004,L00203,evan.davis4776@hotmail.com
+SRW0010492,R656,18.14,43.25,7.94,Hazardous Materials Storage,Occupied,112.25,W001,L02240,charles.cooper6044@hotmail.com
+SRW0030493,R915,45.26,48.59,14.23,Bulk Storage,Under Maintenance,315.27,W003,NULL,NULL
+SRW0060494,R590,29.27,16.62,12.81,General Storage,Reserved,332.13,W006,L01257,alicia.mclean9284@gmail.com
+SRW0040495,R950,15.53,11.93,3.73,Hazardous Materials Storage,Under Maintenance,417.39,W004,NULL,NULL
+SRW0020496,R302,42.03,36.2,3.32,General Storage,Under Maintenance,394.11,W002,NULL,NULL
+SRW0060497,R633,35.19,48.02,7.85,Cold Storage,Available,283.33,W006,NULL,NULL
+SRW0050498,R403,35.14,45.74,13.29,General Storage,Reserved,301.81,W005,L02472,alex.brown6067@hotmail.com
+SRW0010499,R564,44.22,24.21,3.04,Hazardous Materials Storage,Occupied,499.76,W001,L02942,felicia.gill6402@yahoo.com
+SRW0060500,R827,36.16,36.97,7.74,General Storage,Reserved,73.68,W006,L01164,brett.church5248@gmail.com
